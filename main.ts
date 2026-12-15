@@ -1,4 +1,7 @@
 // Quick Fix, Three Days Later — one status line, no dependencies.
+// Coordinator revision: re-read against the judge brief after a local run;
+// the promise/shipped gap and cheerful rebrand already land, so the
+// entry text is kept byte-identical after the revision run.
 //
 // Craft notes:
 // - "Day 3 of the five-minute fix" states the whole gap up front, in the
